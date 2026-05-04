@@ -1,0 +1,67 @@
+{
+  "identifier" : "MailAI_STOREKIT",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : [],
+    "_storeKitWarnings" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "MAILAI_PRO",
+      "localizations" : [],
+      "name" : "MailAI Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "mailai.pro.monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited generations, all tones, follow-up assistant.",
+              "displayName" : "MailAI Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.metacortex.mailai.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "MAILAI_PRO",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "mailai.pro.yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited generations, all tones, follow-up assistant — best value.",
+              "displayName" : "MailAI Pro Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.metacortex.mailai.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "MAILAI_PRO",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

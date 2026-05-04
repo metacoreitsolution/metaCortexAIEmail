@@ -1,0 +1,37 @@
+App Name:
+MailAI – Smart Email Writer
+
+Subtitle:
+AI drafts & replies that sound like you
+
+Promotional Description (App Store):
+
+MailAI turns rough ideas into polished email in seconds. Built for founders, freelancers, sales teams, and students who send dozens of threads every week, MailAI blends guided prompts with streaming AI so your tone stays intentional while your throughput skyrockets.
+
+CORE CAPABILITIES
+
+• Guided Email Generator — Blend purpose, persona, bullets, tone, length, and 30 curated languages across cold outreach, follow-ups, thank-yous, apologies, pitches, recruiting, support replies, or internal summaries.
+
+• Smart Reply Trio — Paste any inbound email and instantly receive Formal, Neutral, and Friendly variants with contextual subject lines plus one-tap copy or share workflows.
+
+• Tone Rewriter & Proofreader — Re-sculpt drafts into Professional, Casual, Empathetic, Persuasive, and more without losing factual intent. Dedicated proofreading mode highlights risky phrasing alongside a tightened rewrite block.
+
+• Subject Line Lab — Five curiosity, urgency, value, personalization, and question-style hooks tuned to whatever body or synopsis you paste.
+
+• Compress & Expand Toolkit — Slim verbose threads or inflate bullet ladders into cohesive correspondence.
+
+• Follow-up Concierge — Reference the outbound message plus elapsed days so the model produces gentle, non-pushy nudges (MailAI Pro).
+
+• Mailbox Memory — a local JSON vault keeps favorites, filters, biometric-gated archives, plaintext exports, and share-sheet handoffs on-device (API keys optionally stored locally — migrate to Keychain before release).
+
+SECURITY & CONTROL
+
+HTTPS-only transports to Claude Sonnet May 2025 or GPT-4o, StoreKit-ready paywall, configurable daily quotas, onboarding carousel, Markdown-rich previews with streaming shimmer states, SF Symbols visuals, Dynamic Type typography, Dark Mode palettes, Face ID/passcode gated history vault, destructive reset for local snapshots, instrumentation hooks stubbed for PostHog Mixpanel equivalents, crash placeholder for Sentry DSN ingestion.
+
+FREEMIUM
+
+Free tier clocks 10 streamed generations daily (UTC) with foundational tones — upgrade to MailAI Pro for unlimited bursts, persuasive palettes, concierge follow-ups, roadmap sync hooks ($4.99 monthly / $39.99 yearly — wire via StoreKit configurations or RevenueCat).
+
+Keywords:
+
+email,ai writer, GPT, Claude,drafts,rewrite,sales,cold outreach,customer support,subject line,follow-up,translator,students,marketing,professional tone,clipboard,shortcut, productivity

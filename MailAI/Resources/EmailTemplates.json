@@ -1,0 +1,184 @@
+{
+  "sections": [
+    {
+      "section_title": "General Emails",
+      "templates": [
+        {
+          "title": "Start Conversation",
+          "subtitle": "Open a new thread with clarity",
+          "prompt": "Write an email to start a new conversation.\n\nTopic: [topic]\nRecipient: [recipient]\n\nGoal:\n- Introduce the topic clearly\n- Set context for discussion\n\nTone: [tone]\n\nInclude:\n- Subject line\n- Brief introduction\n- Purpose of email"
+        },
+        {
+          "title": "Share Information",
+          "subtitle": "Send key details in concise format",
+          "prompt": "Write an informational email.\n\nTopic: [topic]\nRecipient: [recipient]\n\nGoal:\n- Share important details clearly\n\nTone: [tone]\n\nInclude:\n- Subject line\n- Key points\n- Clear explanation"
+        },
+        {
+          "title": "Ask Clarification",
+          "subtitle": "Request missing details before proceeding",
+          "prompt": "Write an email asking for clarification.\n\nTopic: [topic]\nRecipient: [recipient]\n\nGoal:\n- Request missing or unclear information politely\n\nInclude:\n- What needs clarification\n- Specific questions\n- Polite closing"
+        },
+        {
+          "title": "Send Reminder",
+          "subtitle": "Nudge politely without sounding pushy",
+          "prompt": "Write a reminder email.\n\nTopic: [topic]\nRecipient: [recipient]\n\nGoal:\n- Remind politely\n\nTone: friendly and professional\n\nInclude:\n- Reminder context\n- Deadline or urgency\n- Gentle CTA"
+        },
+        {
+          "title": "Express Thanks",
+          "subtitle": "Show appreciation in a thoughtful way",
+          "prompt": "Write a thank-you email.\n\nContext: [topic]\nRecipient: [recipient]\n\nGoal:\n- Show appreciation sincerely\n\nTone: warm and polite\n\nInclude:\n- Reason for thanks\n- Personal touch\n- Closing note"
+        }
+      ]
+    },
+    {
+      "section_title": "Business & Work",
+      "templates": [
+        {
+          "title": "Request Meeting",
+          "subtitle": "Propose time options with clear agenda",
+          "prompt": "Write a meeting request email.\n\nTopic: [topic]\nRecipient: [recipient]\n\nGoal:\n- Schedule a meeting\n\nInclude:\n- Purpose of meeting\n- Suggested time options\n- CTA to confirm"
+        },
+        {
+          "title": "Share Project Update",
+          "subtitle": "Summarize progress blockers and next steps",
+          "prompt": "Write a project update email.\n\nProject: [topic]\nRecipient: [recipient]\n\nInclude:\n- Current progress\n- Key achievements\n- Blockers\n- Next steps"
+        },
+        {
+          "title": "Send Proposal",
+          "subtitle": "Present solution and expected business value",
+          "prompt": "Write a proposal email.\n\nClient: [recipient]\nProject: [topic]\n\nInclude:\n- Proposed solution\n- Benefits\n- Timeline\n- CTA"
+        },
+        {
+          "title": "Delegate Task",
+          "subtitle": "Assign ownership with due dates clearly",
+          "prompt": "Write a task delegation email.\n\nTask: [topic]\nRecipient: [recipient]\n\nInclude:\n- Task details\n- Deadline\n- Expectations"
+        },
+        {
+          "title": "Confirm Decision",
+          "subtitle": "Document final call and action items",
+          "prompt": "Write a decision confirmation email.\n\nTopic: [topic]\nRecipient: [recipient]\n\nInclude:\n- Final decision\n- Key points\n- Next actions"
+        }
+      ]
+    },
+    {
+      "section_title": "Sales & Marketing",
+      "templates": [
+        {
+          "title": "Send Cold Outreach",
+          "subtitle": "Introduce value and earn first reply",
+          "prompt": "Write a cold outreach email.\n\nTarget: [recipient]\nOffer: [topic]\n\nGoal:\n- Get response\n\nInclude:\n- Personalized opening\n- Value proposition\n- CTA"
+        },
+        {
+          "title": "Follow Up Lead",
+          "subtitle": "Re-engage prospects after no response",
+          "prompt": "Write a follow-up email.\n\nContext: [topic]\nRecipient: [recipient]\n\nInclude:\n- Reminder\n- Added value\n- CTA"
+        },
+        {
+          "title": "Pitch Product Demo",
+          "subtitle": "Invite prospect to quick walkthrough",
+          "prompt": "Write a product demo invitation email.\n\nProduct: [topic]\nRecipient: [recipient]\n\nInclude:\n- Benefits\n- Demo invite\n- CTA"
+        },
+        {
+          "title": "Announce New Feature",
+          "subtitle": "Highlight release benefits and impact",
+          "prompt": "Write a feature announcement email.\n\nFeature: [topic]\nRecipient: [recipient]\n\nInclude:\n- What’s new\n- Benefits\n- CTA"
+        },
+        {
+          "title": "Send Newsletter",
+          "subtitle": "Share updates and current campaign offers",
+          "prompt": "Write a newsletter email.\n\nTopic: [topic]\nAudience: [recipient]\n\nInclude:\n- Highlights\n- Updates\n- CTA"
+        }
+      ]
+    },
+    {
+      "section_title": "Career",
+      "templates": [
+        {
+          "title": "Apply for Role",
+          "subtitle": "Submit interest with relevant experience",
+          "prompt": "Write a job application email.\n\nRole: [topic]\nCompany: [recipient]\n\nInclude:\n- Interest\n- Skills\n- Closing"
+        },
+        {
+          "title": "Request Referral",
+          "subtitle": "Ask recommendation with clear context",
+          "prompt": "Write a referral request email.\n\nRole: [topic]\nRecipient: [recipient]\n\nInclude:\n- Context\n- Request\n- Appreciation"
+        },
+        {
+          "title": "Thank Interviewer",
+          "subtitle": "Reinforce interest after interview discussion",
+          "prompt": "Write a thank-you email after interview.\n\nRole: [topic]\nRecipient: [recipient]\n\nInclude:\n- Appreciation\n- Interest\n- Follow-up"
+        },
+        {
+          "title": "Negotiate Offer",
+          "subtitle": "Discuss compensation respectfully and clearly",
+          "prompt": "Write a salary negotiation email.\n\nOffer: [topic]\nRecipient: [recipient]\n\nInclude:\n- Gratitude\n- Request\n- Justification"
+        },
+        {
+          "title": "Submit Resignation",
+          "subtitle": "Provide notice with gratitude and transition",
+          "prompt": "Write a resignation email.\n\nContext: [topic]\nRecipient: [recipient]\n\nInclude:\n- Notice\n- Gratitude\n- Transition"
+        }
+      ]
+    },
+    {
+      "section_title": "Support",
+      "templates": [
+        {
+          "title": "Respond to Ticket",
+          "subtitle": "Answer issue with practical resolution",
+          "prompt": "Write a support response email.\n\nIssue: [topic]\nCustomer: [recipient]\n\nInclude:\n- Acknowledgment\n- Solution\n- Next steps"
+        },
+        {
+          "title": "Apologize for Delay",
+          "subtitle": "Acknowledge inconvenience and restore confidence",
+          "prompt": "Write an apology email for delay.\n\nIssue: [topic]\nRecipient: [recipient]\n\nInclude:\n- Apology\n- Reason\n- Resolution"
+        },
+        {
+          "title": "Request More Details",
+          "subtitle": "Collect specifics for better troubleshooting",
+          "prompt": "Write an email requesting more details.\n\nIssue: [topic]\nRecipient: [recipient]\n\nInclude:\n- Missing info\n- Questions\n- Next step"
+        },
+        {
+          "title": "Share Resolution Steps",
+          "subtitle": "Provide clear actions to fix issue",
+          "prompt": "Write a resolution email.\n\nIssue: [topic]\nRecipient: [recipient]\n\nInclude:\n- Steps\n- Instructions\n- Support"
+        },
+        {
+          "title": "Confirm Refund",
+          "subtitle": "Notify approval and refund timeline",
+          "prompt": "Write a refund confirmation email.\n\nCase: [topic]\nRecipient: [recipient]\n\nInclude:\n- Approval\n- Timeline\n- Closing"
+        }
+      ]
+    },
+    {
+      "section_title": "Personal",
+      "templates": [
+        {
+          "title": "Invite to Event",
+          "subtitle": "Share occasion details and request RSVP",
+          "prompt": "Write an invitation email.\n\nEvent: [topic]\nRecipient: [recipient]\n\nInclude:\n- Event details\n- Date/time\n- RSVP"
+        },
+        {
+          "title": "Send Reminder",
+          "subtitle": "Remind someone about upcoming commitment",
+          "prompt": "Write a reminder email.\n\nTask/Event: [topic]\nRecipient: [recipient]\n\nInclude:\n- Reminder\n- Timing\n- CTA"
+        },
+        {
+          "title": "Send Congratulations",
+          "subtitle": "Celebrate achievement with warm message",
+          "prompt": "Write a congratulation email.\n\nAchievement: [topic]\nRecipient: [recipient]\n\nInclude:\n- Praise\n- Warm tone\n- Closing"
+        },
+        {
+          "title": "Offer Help",
+          "subtitle": "Reach out with practical support",
+          "prompt": "Write an email offering help.\n\nContext: [topic]\nRecipient: [recipient]\n\nInclude:\n- Offer support\n- Specific help\n- Friendly tone"
+        },
+        {
+          "title": "Send Holiday Wishes",
+          "subtitle": "Share seasonal greetings in warm tone",
+          "prompt": "Write a holiday greeting email.\n\nOccasion: [topic]\nRecipient: [recipient]\n\nInclude:\n- Wishes\n- Warm tone\n- Positive message"
+        }
+      ]
+    }
+  ]
+}

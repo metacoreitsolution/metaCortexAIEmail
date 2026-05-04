@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000000111111BBBB000001 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000101 /* AppConfiguration.swift */; };
+		AA000000111111BBBB000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000102 /* AppState.swift */; };
+		AA000000111111BBBB000003 /* MailAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000103 /* MailAIApp.swift */; };
+		AA000000111111BBBB000004 /* ApplicationScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000104 /* ApplicationScreens.swift */; };
+		AA000000111111BBBB000005 /* ContentRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000105 /* ContentRootView.swift */; };
+		AA000000111111BBBB000006 /* FeatureViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000106 /* FeatureViewModels.swift */; };
+		AA000000111111BBBB000007 /* EmailDomainTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000107 /* EmailDomainTypes.swift */; };
+		AA000000111111BBBB000008 /* SavedEmail.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000108 /* SavedEmail.swift */; };
+		AA000000111111BBBB000009 /* SupportedLanguages.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000109 /* SupportedLanguages.swift */; };
+		AA000000111111BBBB000010 /* AnalyticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000110 /* AnalyticsService.swift */; };
+		AA000000111111BBBB000011 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000111 /* APIService.swift */; };
+		AA000000111111BBBB000012 /* CrashReportingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000112 /* CrashReportingService.swift */; };
+		AA000000111111BBBB000014 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000114 /* SubscriptionManager.swift */; };
+		AA000000111111BBBB000015 /* UsageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000115 /* UsageManager.swift */; };
+		AA000000111111BBBB000016 /* EmailComposerActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000116 /* EmailComposerActions.swift */; };
+		AA000000111111BBBB000017 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000117 /* SharedComponents.swift */; };
+		AA000000111111BBBB000019 /* EmailHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000118 /* EmailHistoryStore.swift */; };
+		AA000000111111BBBB000021 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000021 /* AppTheme.swift */; };
+		AA000000111111BBBB000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000018 /* Assets.xcassets */; };
+		AA000000111111BBBB000020 /* EmailTemplates.json in Resources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA000020 /* EmailTemplates.json */; };
+		AA000000111111BBBB000101 /* UsageManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA001001 /* UsageManagerTests.swift */; };
+		AA000000111111BBBB000102 /* APIServiceSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000111111AAAA001002 /* APIServiceSmokeTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA000000111111AAAA000101 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000102 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000103 /* MailAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailAIApp.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000104 /* ApplicationScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationScreens.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000105 /* ContentRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentRootView.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000106 /* FeatureViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureViewModels.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000107 /* EmailDomainTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailDomainTypes.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000108 /* SavedEmail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedEmail.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000109 /* SupportedLanguages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportedLanguages.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000110 /* AnalyticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsService.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000111 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000112 /* CrashReportingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReportingService.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000118 /* EmailHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailHistoryStore.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000021 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000114 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000115 /* UsageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageManager.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000116 /* EmailComposerActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailComposerActions.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000117 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000000111111AAAA000020 /* EmailTemplates.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = EmailTemplates.json; sourceTree = "<group>"; };
+		AA000000111111AAAA000099 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000000111111AAAA000098 /* MailAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MailAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000000111111AAAA000097 /* MailAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MailAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000000111111AAAA001001 /* UsageManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageManagerTests.swift; sourceTree = "<group>"; };
+		AA000000111111AAAA001002 /* APIServiceSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIServiceSmokeTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA000000111111BBBB000701 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000000111111BBBB000702 /* Frameworks Tests */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000000111111CCCC000900 = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111CCCC000901 /* MailAI */,
+				AA000000111111CCCC001000 /* MailAITests */,
+				AA000000111111CCCC000902 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC000902 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA000098 /* MailAI.app */,
+				AA000000111111AAAA000097 /* MailAITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC000901 /* MailAI */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA000103 /* MailAIApp.swift */,
+				AA000000111111AAAA000104 /* ApplicationScreens.swift */,
+				AA000000111111AAAA000105 /* ContentRootView.swift */,
+				AA000000111111AAAA000021 /* AppTheme.swift */,
+				AA000000111111AAAA000101 /* AppConfiguration.swift */,
+				AA000000111111AAAA000102 /* AppState.swift */,
+				AA000000111111AAAA000106 /* FeatureViewModels.swift */,
+				AA000000111111CCCC000903 /* Models */,
+				AA000000111111CCCC000904 /* Services */,
+				AA000000111111CCCC000905 /* Views */,
+				AA000000111111CCCC000906 /* Resources */,
+			);
+			path = MailAI;
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC001000 /* MailAITests */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA001001 /* UsageManagerTests.swift */,
+				AA000000111111AAAA001002 /* APIServiceSmokeTests.swift */,
+			);
+			path = MailAITests;
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC000903 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA000107 /* EmailDomainTypes.swift */,
+				AA000000111111AAAA000108 /* SavedEmail.swift */,
+				AA000000111111AAAA000109 /* SupportedLanguages.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC000904 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA000110 /* AnalyticsService.swift */,
+				AA000000111111AAAA000111 /* APIService.swift */,
+				AA000000111111AAAA000112 /* CrashReportingService.swift */,
+				AA000000111111AAAA000118 /* EmailHistoryStore.swift */,
+				AA000000111111AAAA000114 /* SubscriptionManager.swift */,
+				AA000000111111AAAA000115 /* UsageManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC000905 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA000116 /* EmailComposerActions.swift */,
+				AA000000111111AAAA000117 /* SharedComponents.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA000000111111CCCC000906 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000111111AAAA000099 /* Info.plist */,
+				AA000000111111AAAA000018 /* Assets.xcassets */,
+				AA000000111111AAAA000020 /* EmailTemplates.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA000000111111DDDD001100 /* MailAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000111111EEEE000001 /* Build configuration list for PBXNativeTarget "MailAI" */;
+			buildPhases = (
+				AA000000111111BBBB002001 /* Sources */,
+				AA000000111111BBBB000701 /* Frameworks */,
+				AA000000111111BBBB002501 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MailAI;
+			productName = MailAI;
+			productReference = AA000000111111AAAA000098 /* MailAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA000000111111DDDD001101 /* MailAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000111111EEEE000003 /* Build configuration list for PBXNativeTarget "MailAITests" */;
+			buildPhases = (
+				AA000000111111BBBB003001 /* Sources Tests */,
+				AA000000111111BBBB000702 /* Frameworks Tests */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA000000111111FFFF000901 /* PBXTargetDependency */,
+			);
+			name = MailAITests;
+			productName = MailAITests;
+			productReference = AA000000111111AAAA000097 /* MailAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA000000111111DDDD000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA000000111111DDDD001100 = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+					};
+					AA000000111111DDDD001101 = {
+						TestTargetID = AA000000111111DDDD001100 /* MailAI */;
+					};
+				};
+			};
+			buildConfigurationList = AA000000111111EEEE000099 /* Build configuration list for PBXProject "MailAI" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA000000111111CCCC000900;
+			productRefGroup = AA000000111111CCCC000902 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA000000111111DDDD001100 /* MailAI */,
+				AA000000111111DDDD001101 /* MailAITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000000111111BBBB002501 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000111111BBBB000018 /* Assets.xcassets in Resources */,
+				AA000000111111BBBB000020 /* EmailTemplates.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000000111111BBBB002001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000111111BBBB000001 /* AppConfiguration.swift in Sources */,
+				AA000000111111BBBB000002 /* AppState.swift in Sources */,
+				AA000000111111BBBB000003 /* MailAIApp.swift in Sources */,
+				AA000000111111BBBB000004 /* ApplicationScreens.swift in Sources */,
+				AA000000111111BBBB000005 /* ContentRootView.swift in Sources */,
+				AA000000111111BBBB000006 /* FeatureViewModels.swift in Sources */,
+				AA000000111111BBBB000007 /* EmailDomainTypes.swift in Sources */,
+				AA000000111111BBBB000008 /* SavedEmail.swift in Sources */,
+				AA000000111111BBBB000009 /* SupportedLanguages.swift in Sources */,
+				AA000000111111BBBB000010 /* AnalyticsService.swift in Sources */,
+				AA000000111111BBBB000011 /* APIService.swift in Sources */,
+				AA000000111111BBBB000012 /* CrashReportingService.swift in Sources */,
+				AA000000111111BBBB000014 /* SubscriptionManager.swift in Sources */,
+				AA000000111111BBBB000015 /* UsageManager.swift in Sources */,
+				AA000000111111BBBB000016 /* EmailComposerActions.swift in Sources */,
+				AA000000111111BBBB000017 /* SharedComponents.swift in Sources */,
+				AA000000111111BBBB000019 /* EmailHistoryStore.swift in Sources */,
+				AA000000111111BBBB000021 /* AppTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000000111111BBBB003001 /* Sources Tests */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000111111BBBB000101 /* UsageManagerTests.swift in Sources */,
+				AA000000111111BBBB000102 /* APIServiceSmokeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA000000111111FFFF000901 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA000000111111DDDD001100 /* MailAI */;
+			targetProxy = AA000000111111FFFF000902 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		AA000000111111FFFF000902 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA000000111111DDDD000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA000000111111DDDD001100;
+			remoteInfo = MailAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000111111DDDD100001 /* Debug project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000000111111DDDD100002 /* Release project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AA000000111111EEEE200001 /* MailAI Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MailAI/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.metacortex.mailai;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000000111111EEEE200002 /* MailAI Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MailAI/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.metacortex.mailai;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA000000111111EEEE200003 /* Tests Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.metacortex.mailai.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MailAI.app/MailAI";
+			};
+			name = Debug;
+		};
+		AA000000111111EEEE200004 /* Tests Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.metacortex.mailai.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MailAI.app/MailAI";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000000111111EEEE000099 /* Build configuration list for PBXProject "MailAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000111111DDDD100001 /* Debug project */,
+				AA000000111111DDDD100002 /* Release project */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000111111EEEE000001 /* Build configuration list for PBXNativeTarget "MailAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000111111EEEE200001 /* MailAI Debug */,
+				AA000000111111EEEE200002 /* MailAI Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000111111EEEE000003 /* Build configuration list for PBXNativeTarget "MailAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000111111EEEE200003 /* Tests Debug */,
+				AA000000111111EEEE200004 /* Tests Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AA000000111111DDDD000001 /* Project object */;
+}
