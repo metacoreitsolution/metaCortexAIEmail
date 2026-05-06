@@ -923,10 +923,10 @@ private struct TemplateBrowserRowModel: Identifiable {
     let headline: String
     let rows: [Row]
 
-    func matchesSearch(_ lowered: String) -> Bool {
-        guard !lowered.isEmpty else { return true }
-        if headline.lowercased().contains(lowered) { return true }
-        return rows.contains { row in
+    func filteredRows(matching lowered: String) -> [Row] {
+        guard !lowered.isEmpty else { return rows }
+        if headline.lowercased().contains(lowered) { return rows }
+        return rows.filter { row in
             row.title.lowercased().contains(lowered)
                 || row.subtitle.lowercased().contains(lowered)
                 || row.prompt.lowercased().contains(lowered)
@@ -945,14 +945,38 @@ private struct TemplatesLibraryView: View {
     }
 
     private var filteredCatalog: [TemplateBrowserRowModel] {
-        catalog.filter { bucket in
-            bucket.matchesSearch(trimmedSearch)
+        guard !trimmedSearch.isEmpty else { return catalog }
+        return catalog.compactMap { bucket in
+            let rows = bucket.filteredRows(matching: trimmedSearch)
+            guard !rows.isEmpty else { return nil }
+            return TemplateBrowserRowModel(
+                headline: bucket.headline,
+                rows: rows
+            )
         }
     }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
+                HStack(spacing: 10) {
+                    Image(systemName: "magnifyingglass")
+                        .font(.title3.weight(.medium))
+                        .foregroundStyle(AppTheme.textSecondary)
+
+                    TextField("Search templates...", text: $searchText)
+                        .font(.title3)
+                        .foregroundStyle(MailAIDesign.navyText)
+                        .textInputAutocapitalization(.never)
+                        .disableAutocorrection(true)
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 13)
+                .background(
+                    RoundedRectangle(cornerRadius: 16, style: .continuous)
+                        .fill(AppTheme.bgSecondary)
+                )
+
                 PremiumUpsellBanner(isSubscribed: subscription.isSubscribed) {
                     showPaywall = true
                 }
@@ -985,7 +1009,6 @@ private struct TemplatesLibraryView: View {
             .padding()
         }
         .mailAIDefaultScreenBackground()
-        .searchable(text: $searchText, prompt: "Search templates...")
     }
 
 }
@@ -1157,7 +1180,13 @@ struct SettingsView: View {
 
                                 Spacer()
 
-                                Toggle("", isOn: $appState.useDarkMode)
+                                Toggle(
+                                    "",
+                                    isOn: Binding(
+                                        get: { appState.useDarkMode },
+                                        set: { appState.setDarkModeEnabled($0) }
+                                    )
+                                )
                                     .labelsHidden()
                             }
                             .padding(.vertical, 4)
@@ -1222,6 +1251,7 @@ struct SettingsView: View {
                 }
             }
         }
+        .preferredColorScheme(appState.useDarkMode ? .dark : .light)
         .sheet(isPresented: $showModelPicker) {
             ModelSelectionSheet(
                 selectedModelName: $appState.preferredModelName,
@@ -1253,7 +1283,7 @@ struct SettingsView: View {
             Spacer()
 
             Text("Settings")
-                .font(.title3.weight(.bold))
+                .font(.headline.weight(.bold))
                 .foregroundStyle(MailAIDesign.navyText)
 
             Spacer()
@@ -1270,18 +1300,18 @@ struct SettingsView: View {
         HStack {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
-                    .font(.title3.weight(.semibold))
+                    .font(.headline.weight(.semibold))
                     .foregroundStyle(MailAIDesign.navyText)
                 if let subtitle {
                     Text(subtitle)
-                        .font(.subheadline)
+                        .font(.footnote)
                         .foregroundStyle(AppTheme.textSecondary)
                 }
             }
             Spacer()
             if let value {
                 Text(value)
-                    .font(.title3.weight(.semibold))
+                    .font(.headline.weight(.semibold))
                     .foregroundStyle(AppTheme.accent)
             }
             Image(systemName: "chevron.right")
@@ -1305,7 +1335,7 @@ private struct SettingsSectionCard<Content: View>: View {
                     .font(.title3.weight(.semibold))
                     .foregroundStyle(iconTint)
                 Text(title)
-                    .font(.title2.weight(.bold))
+                    .font(.title3.weight(.bold))
                     .foregroundStyle(MailAIDesign.navyText)
             }
 
@@ -1335,7 +1365,7 @@ private struct SettingsActionRow: View {
                     .foregroundStyle(iconTint)
                     .frame(width: 28)
                 Text(title)
-                    .font(.title3.weight(.medium))
+                    .font(.headline.weight(.medium))
                     .foregroundStyle(MailAIDesign.navyText)
                 Spacer()
                 Image(systemName: "chevron.right")
@@ -1391,7 +1421,7 @@ private struct ModelSelectionSheet: View {
                     } label: {
                         HStack {
                             Text(option.rawValue)
-                                .font(.title3.weight(.semibold))
+                                .font(.headline.weight(.semibold))
                                 .foregroundStyle(selected ? MailAIDesign.navyText : AppTheme.textSecondary)
                             Spacer()
                             if option.requiresPremium {
@@ -1421,10 +1451,16 @@ private struct ModelSelectionSheet: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Done") {
-                        dismiss()
+                    if #available(iOS 16.0, *) {
+                        Button("Done") {
+                            dismiss()
+                        }
+                        .fontWeight(.semibold)
+                    } else {
+                        Button("Done") {
+                            dismiss()
+                        }
                     }
-                    .fontWeight(.semibold)
                 }
             }
         }
